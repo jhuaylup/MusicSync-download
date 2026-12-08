@@ -14,6 +14,8 @@ One installer works on all Windows computers: it detects your processor and sele
 | Snapdragon / ARM laptop (e.g. Surface Pro, Galaxy Book with Snapdragon) | **ARM64** |
 | Intel or AMD computer | **x64** |
 
+**Android app:** on the same page, download **MusicSync-x.x.x.apk** on your phone.
+
 > The files called **Source code (zip)** and **Source code (tar.gz)** are added automatically by GitHub. They only contain this page and are not needed.
 
 ## How to install
@@ -40,6 +42,9 @@ One installer works on all Windows computers: it detects your processor and sele
 - Updates now install over the previous version: no need to uninstall, and your folder and settings are kept
   *(If you have 0.9.3 or earlier, uninstall it once before installing 0.9.4. After that, updates install normally.)*
 - Ready for a future Google Play release
+- The progress notification always stays on one line (long song names end with "…")
+- The app icon shows a **1** while syncing and when a sync has finished, instead of an empty dot
+- Removing old songs (Mirror Sync) now shows its progress in the notification and in the app
 
 **Windows**
 - No changes besides the version number; the installer updates 0.9.2 or 0.9.3 in place
