@@ -34,6 +34,16 @@ One installer works on all Windows computers: it detects your processor and sele
 
 ## What's new
 
+### 0.9.4
+**Android**
+- Updated for Android 16, the version Google Play requires since August 2026
+- Updates now install over the previous version: no need to uninstall, and your folder and settings are kept
+  *(If you have 0.9.3 or earlier, uninstall it once before installing 0.9.4. After that, updates install normally.)*
+- Ready for a future Google Play release
+
+**Windows**
+- No changes besides the version number; the installer updates 0.9.2 or 0.9.3 in place
+
 ### 0.9.3
 **Windows**
 - The playlist list no longer jumps when you tick playlists, use Select all or Clear
