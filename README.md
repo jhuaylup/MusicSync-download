@@ -36,6 +36,10 @@ One installer works on all Windows computers: it detects your processor and sele
 
 ## What's new
 
+### 0.9.5
+- **Add & Update** and **Playlists Only**: playlists you untick on Windows are removed from the phone. Your songs are never removed in these modes (only Mirror Sync removes songs).
+- Windows: switching between sync modes no longer moves the window layout
+
 ### 0.9.4
 **Android**
 - Updated for Android 16, the version Google Play requires since August 2026
