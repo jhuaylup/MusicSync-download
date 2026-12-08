@@ -2,6 +2,10 @@
 
 Sync your iTunes playlists from Windows to your Android phone over Wi-Fi.
 
+MusicSync has two parts:
+- **MusicSync for Windows**: download it here (below).
+- **MusicSync for Android**: get it from **Google Play** (coming soon). The Android app also has a link to this page.
+
 ## Download the latest version
 
 **[⬇ Download MusicSync for Windows](https://github.com/jhuaylup/MusicSync-download/releases/latest)**
@@ -14,8 +18,6 @@ One installer works on all Windows computers: it detects your processor and sele
 | Snapdragon / ARM laptop (e.g. Surface Pro, Galaxy Book with Snapdragon) | **ARM64** |
 | Intel or AMD computer | **x64** |
 
-**Android app:** on the same page, download **MusicSync-x.x.x.apk** on your phone.
-
 > The files called **Source code (zip)** and **Source code (tar.gz)** are added automatically by GitHub. They only contain this page and are not needed.
 
 ## How to install
@@ -24,7 +26,7 @@ One installer works on all Windows computers: it detects your processor and sele
 2. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway** (the installer is not digitally signed yet).
 3. Keep the recommended version and leave **"Allow MusicSync through Windows Firewall"** ticked. It is needed for Wi-Fi sync.
 4. Open MusicSync, click **Read iTunes**, tick your playlists and press **Start session**.
-5. On your phone, open MusicSync, tap **Scan QR code** and follow the steps.
+5. On your phone, install **MusicSync** from Google Play, open it, tap **Scan QR code** and follow the steps.
 
 **Updating:** download the newest installer and run it. It updates MusicSync in place and keeps your settings.
 
