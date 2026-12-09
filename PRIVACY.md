@@ -46,4 +46,4 @@ If this policy changes, the new version will be published on this page with a ne
 
 ## Contact
 
-Zenit Labs, developer of MusicSync. Questions about this policy: **jhuaylup@gmail.com**
+Zenit Labs, developer of MusicSync. Questions about this policy: **zenit.equipment@gmail.com**
