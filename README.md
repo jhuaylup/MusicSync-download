@@ -2,6 +2,8 @@
 
 Sync your iTunes playlists from Windows to your Android phone over Wi-Fi.
 
+> **Important:** MusicSync works with **iTunes installed from Apple's website**, not with the iTunes app from the Microsoft Store. See [Which iTunes do I need?](#which-itunes-do-i-need)
+
 MusicSync has two parts:
 - **MusicSync for Windows**: download it here (below).
 - **MusicSync for Android**: get it from **Google Play** (coming soon). The Android app also has a link to this page.
@@ -20,19 +22,31 @@ One installer works on all Windows computers: it detects your processor and sele
 
 > The files called **Source code (zip)** and **Source code (tar.gz)** are added automatically by GitHub. They only contain this page and are not needed.
 
+## Which iTunes do I need?
+
+MusicSync needs **iTunes for Windows installed from Apple's website**. The iTunes app from the **Microsoft Store** does not work with MusicSync.
+
+**Install iTunes from Apple:**
+1. Download it directly from Apple: **[iTunes for Windows (64-bit)](https://www.apple.com/itunes/download/win64)**. You can also go to [apple.com/itunes](https://www.apple.com/itunes/), scroll to *Looking for other versions?* and choose **Windows** (not Microsoft Store).
+2. If you have the Microsoft Store version, uninstall it first: **Settings → Apps → Installed apps → iTunes → Uninstall**. Your music library stays in your Music folder.
+3. Install iTunes from the file you downloaded and open it once, so your library loads.
+
+**How to check which iTunes you have:** open File Explorer and go to `C:\Program Files\iTunes`. If that folder has **iTunes.exe**, you have the Apple version and MusicSync will work. If the folder does not exist, your iTunes came from the Microsoft Store.
+
 ## How to install
 
-1. Download and run **MusicSync-Setup-x.x.x.exe**.
-2. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway** (the installer is not digitally signed yet).
-3. Keep the recommended version and leave **"Allow MusicSync through Windows Firewall"** ticked. It is needed for Wi-Fi sync.
-4. Open MusicSync, click **Read iTunes**, tick your playlists and press **Start session**.
-5. On your phone, install **MusicSync** from Google Play, open it, tap **Scan QR code** and follow the steps.
+1. Make sure you have **iTunes from Apple's website** (see above).
+2. Download and run **MusicSync-Setup-x.x.x.exe**.
+3. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway** (the installer is not digitally signed yet).
+4. Keep the recommended version and leave **"Allow MusicSync through Windows Firewall"** ticked. It is needed for Wi-Fi sync.
+5. Open MusicSync, click **Read iTunes**, tick your playlists and press **Start session**.
+6. On your phone, install **MusicSync** from Google Play, open it, tap **Scan QR code** and follow the steps.
 
 **Updating:** download the newest installer and run it. It updates MusicSync in place and keeps your settings.
 
 ## Requirements
 
-- Windows 10 or 11 (64-bit) with iTunes
+- Windows 10 or 11 (64-bit) with **iTunes installed from Apple's website** (not the Microsoft Store version)
 - Android 8.0 or later
 - Phone and computer on the same Wi-Fi network
 
@@ -105,6 +119,7 @@ MusicSync does not collect or share any personal information. Read the [privacy 
 
 ## Good to know
 
+- If **Read iTunes** fails or finds no playlists, you probably have the Microsoft Store version of iTunes. Install iTunes from Apple's website (see [Which iTunes do I need?](#which-itunes-do-i-need)).
 - Playlists are saved in the main folder you choose on the phone; songs are organised as Artist / Album.
 - If the phone cannot connect: check that both devices are on the same Wi-Fi, the session is running on Windows, and your Wi-Fi is set to **Private** in Windows network settings. Also check that only one MusicSync window is open (Task Manager).
 - Need help? Write to **zenit.equipment@gmail.com** and attach the file `%LOCALAPPDATA%\MusicSync\musicsync.log`.
