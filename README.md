@@ -85,6 +85,10 @@ One installer works on all Windows computers: it detects your processor and sele
 - Clear messages when the phone cannot reach the computer
 - "MusicSync for Windows" section with a link to this page
 
+## Privacy
+
+MusicSync does not collect or share any personal information. Read the [privacy policy](PRIVACY.md).
+
 ## Good to know
 
 - Playlists are saved in the main folder you choose on the phone; songs are organised as Artist / Album.
