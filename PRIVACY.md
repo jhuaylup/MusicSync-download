@@ -2,7 +2,7 @@
 
 *Last updated: 9 December 2026*
 
-MusicSync is made up of two apps: **MusicSync for Windows** and **MusicSync for Android**. They copy your own music and playlists from your Windows computer to your Android phone over your local Wi-Fi network. This policy explains what the apps access and what happens to that information.
+MusicSync is developed by **Zenit Labs**. It is made up of two apps: **MusicSync for Windows** and **MusicSync for Android**. They copy your own music and playlists from your Windows computer to your Android phone over your local Wi-Fi network. This policy explains what the apps access and what happens to that information.
 
 **In short: MusicSync does not collect, store or share any personal information. Everything stays on your computer and your phone.**
 
@@ -46,4 +46,4 @@ If this policy changes, the new version will be published on this page with a ne
 
 ## Contact
 
-Questions about this policy: **jhuaylup@gmail.com**
+Zenit Labs, developer of MusicSync. Questions about this policy: **jhuaylup@gmail.com**

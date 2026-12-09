@@ -93,3 +93,7 @@ MusicSync does not collect or share any personal information. Read the [privacy 
 
 - Playlists are saved in the main folder you choose on the phone; songs are organised as Artist / Album.
 - If the phone cannot connect: check that both devices are on the same Wi-Fi, the session is running on Windows, and your Wi-Fi is set to **Private** in Windows network settings.
+
+---
+
+MusicSync is made by **Zenit Labs**.
