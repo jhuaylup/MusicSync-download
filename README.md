@@ -38,6 +38,20 @@ One installer works on all Windows computers: it detects your processor and sele
 
 ## What's new
 
+### 1.0
+**Windows**
+- Works with the Google Play version of MusicSync, both free and Unlimited
+- Closing MusicSync never freezes. If a session is open, it asks first.
+- The installer closes a running MusicSync by itself before updating
+- Clear message if another MusicSync window is still open and using the connection
+- New diagnostic log for support: `%LOCALAPPDATA%\MusicSync\musicsync.log` (it contains no personal data)
+
+**Android (Google Play)**
+- Free: **Mirror Sync** of the first 20 songs of your playlists
+- **MusicSync Unlimited**: one-time purchase of USD 2.99 that unlocks all songs and the **Add & Update** and **Playlists Only** modes
+- Secure connection to your computer, locked to the session you scanned
+- Link to the privacy policy in the app
+
 ### 0.9.5
 - **Add & Update** and **Playlists Only**: playlists you untick on Windows are removed from the phone. Your songs are never removed in these modes (only Mirror Sync removes songs).
 - Windows: switching between sync modes no longer moves the window layout
@@ -92,7 +106,8 @@ MusicSync does not collect or share any personal information. Read the [privacy 
 ## Good to know
 
 - Playlists are saved in the main folder you choose on the phone; songs are organised as Artist / Album.
-- If the phone cannot connect: check that both devices are on the same Wi-Fi, the session is running on Windows, and your Wi-Fi is set to **Private** in Windows network settings.
+- If the phone cannot connect: check that both devices are on the same Wi-Fi, the session is running on Windows, and your Wi-Fi is set to **Private** in Windows network settings. Also check that only one MusicSync window is open (Task Manager).
+- Need help? Write to **zenit.equipment@gmail.com** and attach the file `%LOCALAPPDATA%\MusicSync\musicsync.log`.
 
 ---
 
